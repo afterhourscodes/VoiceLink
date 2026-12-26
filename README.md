@@ -2,7 +2,7 @@
 
 **Connect Minecraft Simple Voice Chat groups with Discord voice channels.**
 
-VoiceLink is an open-source project exploring a two-way voice bridge between Minecraft servers running [Simple Voice Chat](https://modrepo.de/minecraft/voicechat/wiki/introduction) and Discord. The goal is to let players in Minecraft and people in Discord talk together naturally, without either side having to leave their preferred platform.
+VoiceLink is an open-source project exploring a two-way voice bridge between Minecraft servers running [Simple Voice Chat](https://modrinth.com/plugin/simple-voice-chat) and Discord. The goal is to let players in Minecraft and people in Discord talk together naturally, without either side having to leave their preferred platform.
 
 > **Status: Early planning / prototype stage.** The project is being designed. Features below describe the intended direction and are not implemented yet.
 
